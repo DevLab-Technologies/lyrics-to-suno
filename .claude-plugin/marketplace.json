@@ -1,0 +1,12 @@
+{
+  "name": "lyrics-to-suno",
+  "description": "Turn existing lyrics into SUNO-ready lyrics in any Arabic dialect, English accent and more.",
+  "owner": { "name": "DevLab Technologies" },
+  "plugins": [
+    {
+      "name": "lyrics-to-suno",
+      "source": "./",
+      "description": "Asks for the style, language, dialect and accent, then converts your lyrics into SUNO-ready lyrics with tags, pronunciation spelling, a style prompt and a change log."
+    }
+  ]
+}
