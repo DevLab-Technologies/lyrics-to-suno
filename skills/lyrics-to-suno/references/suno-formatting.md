@@ -38,7 +38,7 @@
 - Leave one blank line between sections and none inside a section.
 
 ## 4. Pronunciation spelling
-- **Arabic**: full تشكيل on every letter that needs it, and the sounds of the chosen dialect and accent from arabic-dialects.md, checked **word by word** (§2), never as a letter replacement (Cairo قلبي → ءَلْبِي, but رقم → رَقَمْ and القرآن keeps ق). Write assimilations and elisions as heard (الشمس → إِشْشَمْس, عند الناس → عَنِ النَّاس). For MSA: full classical تشكيل with سكون at line ends.
+- **Arabic**: full تشكيل on every letter that needs it, and the sounds of the chosen dialect and accent from arabic-dialects.md, checked **word by word** (§2), never as a letter replacement (Cairo قلبي → ءَلْبِي, but رقم → رَقَمْ and القرآن keeps ق). Write assimilations and elisions as heard (الشمس → إِشَّمْسْ, عند الناس → عَنْدِ النَّاسْ). For MSA: full classical تشكيل with سكون at line ends.
 - **English and other languages**: respell only accent features that change the sung sound (Southern "y'all", "tahm"; RP non-rhotic "cah"; London "wa'er") and names or foreign words, keeping lines readable.
 - Write elongations only where the original clearly asks for them (يا لَيْلْ → يَا لِيييلْ); at most one extra vowel letter.
 
