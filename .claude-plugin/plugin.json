@@ -1,6 +1,6 @@
 {
   "name": "lyrics-to-suno",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Converts existing song lyrics into SUNO-ready lyrics for the chosen language, dialect, accent and style: section tags, pronunciation spelling (full tashkeel for Arabic), cleaning, and a SUNO style prompt.",
   "author": { "name": "DevLab Technologies" },
   "keywords": ["suno", "lyrics", "arabic", "tashkeel", "music", "formatting"],

@@ -70,12 +70,13 @@ In this order:
 3. **Style** — compact, extended, exclude (each in its own code block).
 4. **SUNO lyrics** — one code block, ready to paste, ending with `[End]`.
 5. **Change log** — table: original → SUNO version → reason (pronunciation, cleaning, line split, meter...). With "Pronunciation and tags only" the log shows respellings and cleaning only.
-6. **Watch list** — words most likely to be mispronounced on the first generation and the fallback spelling to try.
+6. **Watch list** — words kept or shifted on a judgement call, and words most likely to be mispronounced on the first generation and the fallback spelling to try.
 7. **Tips** — number of generations to compare, crop or extend advice.
 
 Then offer: `Another style`, `Another dialect/accent`, `Full polish of meter and rhyme`, Other.
 
 ## Rules
+- Pronunciation is decided word by word, never letter by letter: a dialect sound change does not apply to every word (Cairo قلبي → ءَلْبِي but الرقم stays الرَّقَمْ). See §2 of [references/arabic-dialects.md](references/arabic-dialects.md).
 - Never change meaning. At "Pronunciation and tags only", the words stay the same; only their spelling, line breaks and tags change.
 - Every word outside `[ ]` is sung: no notes, chord names, numbering or speaker names in plain text.
 - Keep the chorus identical every time it repeats, including its spelling.
